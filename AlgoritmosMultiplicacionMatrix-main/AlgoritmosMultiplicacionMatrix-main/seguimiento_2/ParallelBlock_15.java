@@ -69,24 +69,24 @@ public class ParallelBlock_15 {
         long[][] matrizB = generarMatriz(n);
 
         // ==========================================
-        // PRUEBA DEL ALGORITMO 1: NaivOnArray
+        // PRUEBA DEL ALGORITMO 15: ParallelBlock
         // ==========================================
         // A. Tomar el tiempo de inicio
-        long tiempoInicioNaiv = System.nanoTime();
+        long tiempoInicioParallel = System.nanoTime();
 
         // B. Ejecutar el algoritmo
-        long[][] resultadoNaiv = v4ParallelBlock(matrizA, matrizB, n, bSize);
+        long[][] resultadoParallel = v4ParallelBlock(matrizA, matrizB, n, bSize);
 
         // C. Tomar el tiempo final
-        long tiempoFinNaiv = System.nanoTime();
+        long tiempoFinParallel = System.nanoTime();
 
         // D. Calcular la diferencia
-        long tiempoEjecucionNaiv = tiempoFinNaiv - tiempoInicioNaiv;
+        long tiempoEjecucionParallel = tiempoFinParallel - tiempoInicioParallel;
 
         // E. Imprimir el resultado (puedes pasarlo a milisegundos para que sea más legible)
         System.out.println("15. Tiempo Parallel Block: "
-                + tiempoEjecucionNaiv + " nanosegundos ("
-                + (tiempoEjecucionNaiv / 1_000_000_000.0) + " s)");
+                + tiempoEjecucionParallel + " nanosegundos ("
+                + (tiempoEjecucionParallel / 1_000_000_000.0) + " s)");
 
     }
 

@@ -52,24 +52,24 @@ public class Sequentialblock_14 {
         long[][] matrizB = generarMatriz(n);
 
         // ==========================================
-        // PRUEBA DEL ALGORITMO 1: NaivOnArray
+        // PRUEBA DEL ALGORITMO 14: Sequentialblock
         // ==========================================
         // A. Tomar el tiempo de inicio
-        long tiempoInicioNaiv = System.nanoTime();
+        long tiempoInicioSequentialblock = System.nanoTime();
 
         // B. Ejecutar el algoritmo
-        long[][] resultadoNaiv = v3SequentialBlock(matrizA, matrizB, n, bSize);
+        long[][] resultadoSequentialblock = v3SequentialBlock(matrizA, matrizB, n, bSize);
 
         // C. Tomar el tiempo final
-        long tiempoFinNaiv = System.nanoTime();
+        long tiempoFinSequentialblock = System.nanoTime();
 
         // D. Calcular la diferencia
-        long tiempoEjecucionNaiv = tiempoFinNaiv - tiempoInicioNaiv;
+        long tiempoEjecucionSequentialblock = tiempoFinSequentialblock - tiempoInicioSequentialblock;
 
         // E. Imprimir el resultado (puedes pasarlo a milisegundos para que sea más legible)
         System.out.println("14. Tiempo Sequential Block: "
-                + tiempoEjecucionNaiv + " nanosegundos ("
-                + (tiempoEjecucionNaiv / 1_000_000_000.0) + " s)");
+                + tiempoEjecucionSequentialblock + " nanosegundos ("
+                + (tiempoEjecucionSequentialblock / 1_000_000_000.0) + " s)");
 
         
     }
